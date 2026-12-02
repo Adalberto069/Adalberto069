@@ -108,6 +108,14 @@ Aprendizado contínuo em cibersegurança, inteligência artificial, programaçã
 
 Nem toda ideia precisa nascer como um produto. Aqui ficam experiências de desenvolvimento, arquitetura, bancos de dados e segurança em diferentes estágios de maturidade.
 
+### 🔐 [BruteForce-Lab](https://github.com/Adalberto069/BruteForce-Lab)
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-405A80?style=flat-square) ![Medusa](https://img.shields.io/badge/Medusa-555555?style=flat-square) ![Enum4linux](https://img.shields.io/badge/Enum4linux-555555?style=flat-square) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+
+Laboratório de cibersegurança que desenvolvi durante um desafio da DIO, na aula de Isadora Ferrão. Testei a autenticação FTP, HTTP e SMB utilizando Kali Linux e Metasploitable 2, documentando os resultados, as capturas de tela e as medidas de prevenção.
+
+[Repositório e documentação](https://github.com/Adalberto069/BruteForce-Lab)
+
 [Explorar laboratórios](labs/) · [Ver todos os repositórios](https://github.com/Adalberto069?tab=repositories)
 
 ## 📊 Minha jornada no GitHub
